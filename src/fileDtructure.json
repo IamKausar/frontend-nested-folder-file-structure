@@ -1,0 +1,65 @@
+[
+  {
+    "id": 100,
+    "name": "public",
+    "isFolder": true,
+    "children": [
+      {
+        "id": 101,
+        "name": "index.html",
+        "isFolder": false
+      }
+    ]
+  },
+  {
+    "id": 200,
+    "name": "src",
+    "isFolder": true,
+    "children": [
+      {
+        "id": 201,
+        "name": "app.js",
+        "isFolder": false
+      },
+      {
+        "id": 202,
+        "name": "components",
+        "isFolder": true,
+        "children": [
+          {
+            "id": 20201,
+            "name": "test1.js",
+            "isFolder": true,
+            "children": [
+              {
+                "id": 2020101,
+                "name": "test2.js",
+                "isFolder": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 203,
+        "name": "data.json",
+        "isFolder": false
+      },
+      {
+        "id": 204,
+        "name": "index.js",
+        "isFolder": false
+      },
+      {
+        "id": 205,
+        "name": "style.css",
+        "isFolder": false
+      }
+    ]
+  },
+  {
+    "id": 300,
+    "name": "package.json",
+    "isFolder": false
+  }
+]

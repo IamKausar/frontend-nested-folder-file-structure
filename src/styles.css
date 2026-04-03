@@ -1,0 +1,23 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.list-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  text-align: start;
+}
+
+.list-item {
+  margin-left: 2rem;
+  cursor: pointer;
+  /* border-left: 1px solid gray; */
+}
+
+.icon {
+  width: 1rem;
+  margin: 0 0.5rem;
+}
